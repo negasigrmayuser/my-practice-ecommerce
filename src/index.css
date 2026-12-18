@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+.container{
+    padding: 40px 0 30px 5%;
+}
+.con{
+    margin-top: 60px;
+}
