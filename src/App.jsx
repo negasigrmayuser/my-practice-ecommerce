@@ -9,7 +9,7 @@ import ShopCategory from './pages/ShopCategory'
 import Cart from './pages/Cart'
 import LoginSignup from './pages/LoginSignup'
 import womban from './component/assets/images/womban.jpg'
-import Kidban from './component/assets/images/Kidban.jpg'
+import Kidban from './component/assets/images/KidBan.jpg'
 import meanBanner from './component/assets/images/meanBanner.jpg'
 import Footer from './component/footer/Footer'
 Footer
